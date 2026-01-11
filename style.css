@@ -1,0 +1,137 @@
+@import url("https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap");
+
+@font-face {
+  font-family: "Modified_Irish_Grover";
+  src: url("forrasok/Irish_Grover/IrishGrover-Regular.woff2") format("woff2");
+  font-weight: normal;
+  font-style: normal;
+}
+
+:root {
+  --body-background-color: gray;
+  --main-background-color: white;
+  --section-background-color: rgb(217, 217, 217);
+}
+
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+body {
+  background-color: var(--body-background-color);
+}
+
+main {
+  background-color: var(--main-background-color);
+  max-width: 900px;
+  margin-inline: auto;
+}
+img {
+  width: 100%;
+}
+header {
+  width: 100%;
+  aspect-ratio: 1199 / 725;
+  background-image: url(forrasok/kep1_valtozat_vagott.png);
+  background-size: contain;
+  background-repeat: no-repeat;
+
+  display: grid;
+  place-items: center;
+}
+
+article {
+  font-family: "Outfit", sans-serif;
+}
+
+h1 {
+  font-family: "Modified_Irish_Grover", system-ui;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 80px;
+
+  color: white;
+  background-color: rgba(9, 9, 9, 0.5);
+  padding-inline: 30px;
+  border-radius: 20px;
+}
+
+section {
+  background-color: var(--section-background-color);
+
+  margin: 20px;
+  padding: 20px;
+
+  border-radius: 10px;
+}
+
+section div {
+  background-color: white;
+  border-radius: 20px;
+  padding: 15px;
+}
+
+section div img {
+  border-radius: 20px;
+}
+
+.section_1 {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  grid-template-areas: "k sz";
+  gap: 20px;
+}
+
+.section_2 {
+  display: grid;
+  grid-template-columns: 1fr 1.3fr;
+  grid-template-areas: "sz k";
+  gap: 20px;
+}
+
+h2 {
+  font-weight: 500;
+  border-bottom: 2px solid black;
+  margin-bottom: 10px;
+}
+
+.div_kep {
+  grid-area: k;
+  display: grid;
+  align-items: center;
+}
+
+.div_szov {
+  grid-area: sz;
+}
+
+.div_szov p {
+  font-size: 16.5px;
+}
+
+@media screen and (max-width:699px) {
+  .section_1 {
+    grid-template-columns: 1fr;
+    grid-template-areas: 
+    "k"
+    "sz";
+  }
+
+    .section_2 {
+    grid-template-columns: 1fr;
+    grid-template-areas: 
+    "k"
+    "sz";
+  }
+
+  h1 {
+    font-size: 50px;
+  }
+}
+
+@media screen and (max-width:500px) {
+  h1 {
+    font-size: 25px;
+  }
+}
